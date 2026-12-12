@@ -1,0 +1,23 @@
+{
+  "description": "Selected diagram ingestion summaries from runtime_state/live_ingestion",
+  "sample": [
+    {
+      "run_id": "ONB-001",
+      "diagram_id": "branch_topology",
+      "node_count": 8,
+      "edge_count": 7
+    },
+    {
+      "run_id": "ONB-008",
+      "diagram_id": "app_db_topology",
+      "node_count": 12,
+      "edge_count": 14
+    },
+    {
+      "run_id": "ONB-014",
+      "diagram_id": "wan_topology",
+      "node_count": 8,
+      "edge_count": 7
+    }
+  ]
+}
