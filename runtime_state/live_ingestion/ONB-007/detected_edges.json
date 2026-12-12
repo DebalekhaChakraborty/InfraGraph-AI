@@ -1,5 +1,77 @@
 [
   {
+    "source": "RFDET-006",
+    "target": "RFDET-011",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.371,
+    "connector_id": "SEG-012",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-010",
+    "target": "RFDET-011",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.458,
+    "connector_id": "SEG-030",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-010",
+    "target": "RFDET-006",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.446,
+    "connector_id": "SEG-065",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-010",
+    "target": "RFDET-007",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.472,
+    "connector_id": "SEG-064",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-002",
+    "target": "RFDET-008",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.442,
+    "connector_id": "SEG-048",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-003",
+    "target": "RFDET-004",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.442,
+    "connector_id": "SEG-076",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-001",
+    "target": "RFDET-003",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.386,
+    "connector_id": "SEG-120",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-001",
+    "target": "RFDET-002",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.385,
+    "connector_id": "SEG-083",
+    "source_type": "vision_connector_extraction"
+  },
+  {
     "source": "DC-RTR-01",
     "target": "DC-FW-01",
     "relationship": "connected_to",

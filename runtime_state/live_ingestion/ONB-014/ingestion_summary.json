@@ -1,0 +1,156 @@
+{
+  "diagram_id": "wan_topology",
+  "run_id": "ONB-014",
+  "source": "live_rfdetr_subprocess",
+  "detection_source": "LIVE_RFDETR_INFERENCE",
+  "runtime_mode": "LIVE_RFDETR_INFERENCE",
+  "node_count": 8,
+  "edge_count": 7,
+  "annotation_preview": {
+    "rendered": false,
+    "boxes_rendered": 0,
+    "boxes_skipped": 0,
+    "boxes_skipped_large": 0,
+    "connectors_rendered": 0,
+    "connectors_skipped": 0,
+    "connectors_skipped_long": 0,
+    "overlay_mode": "clean",
+    "draw_connectors": false,
+    "renderer_version": "v3_clean_overlay_v1"
+  },
+  "rfdetr_inference_time_s": 3.936,
+  "rfdetr_error": "",
+  "use_live_rfdetr": true,
+  "rfdetr_subprocess": {
+    "ok": true,
+    "source": "live_rfdetr_subprocess",
+    "detector": "RF-DETR",
+    "python_executable": "/home/AI_POC/venvs/debalekha/bin/python",
+    "checkpoint_path": "/home/AI_POC/infragraph-ai/model_artifacts/rfdetr_v3/checkpoint_best_total.pth",
+    "checkpoint_load_strategy": "constructor_pretrain_weights",
+    "model_class": "RFDETRBase",
+    "image_path": "/home/AI_POC/infragraph-ai/assets/onboarding/ONB-014/original.png",
+    "inference_runtime_ms": 3936,
+    "inference_strategy": "predict(image)",
+    "detections": [
+      {
+        "label": "cls0",
+        "device_type": "server",
+        "confidence": 0.9642,
+        "bbox": {
+          "x1": 329.4,
+          "y1": 318.6,
+          "x2": 398.6,
+          "y2": 386.0
+        }
+      },
+      {
+        "label": "cls0",
+        "device_type": "server",
+        "confidence": 0.9632,
+        "bbox": {
+          "x1": 1058.0,
+          "y1": 368.1,
+          "x2": 1125.9,
+          "y2": 435.3
+        }
+      },
+      {
+        "label": "cls0",
+        "device_type": "server",
+        "confidence": 0.9606,
+        "bbox": {
+          "x1": 329.8,
+          "y1": 633.0,
+          "x2": 398.3,
+          "y2": 700.7
+        }
+      },
+      {
+        "label": "cls0",
+        "device_type": "server",
+        "confidence": 0.9591,
+        "bbox": {
+          "x1": 834.4,
+          "y1": 550.7,
+          "x2": 902.4,
+          "y2": 617.7
+        }
+      },
+      {
+        "label": "switch",
+        "device_type": "switch",
+        "confidence": 0.9584,
+        "bbox": {
+          "x1": 1169.7,
+          "y1": 517.4,
+          "x2": 1238.8,
+          "y2": 584.5
+        }
+      },
+      {
+        "label": "load_balancer",
+        "device_type": "load_balancer",
+        "confidence": 0.9537,
+        "bbox": {
+          "x1": 77.3,
+          "y1": 285.1,
+          "x2": 146.6,
+          "y2": 352.7
+        }
+      },
+      {
+        "label": "load_balancer",
+        "device_type": "load_balancer",
+        "confidence": 0.951,
+        "bbox": {
+          "x1": 567.5,
+          "y1": 434.3,
+          "x2": 636.1,
+          "y2": 501.7
+        }
+      },
+      {
+        "label": "load_balancer",
+        "device_type": "load_balancer",
+        "confidence": 0.95,
+        "bbox": {
+          "x1": 77.8,
+          "y1": 592.5,
+          "x2": 146.3,
+          "y2": 659.5
+        }
+      }
+    ],
+    "annotated_image_path": "/tmp/infragraph_rfdetr_mc1u3_f7/infragraph_rfdetr_overlay.png",
+    "detector_runtime_mode": "live_rfdetr_subprocess",
+    "python_resolution": {
+      "python_resolution_mode": "env",
+      "python_executable": "/home/AI_POC/venvs/debalekha/bin/python",
+      "requested_detector_python": "/home/AI_POC/venvs/debalekha/bin/python",
+      "resolved_detector_python": "/home/AI_POC/venvs/debalekha/bin/python",
+      "resolved_from_env": true,
+      "resolved_from_path": false,
+      "streamlit_python": "/home/AI_POC/venvs/debalekha/bin/python",
+      "fallback_reason": "",
+      "runtime": {
+        "ok": true,
+        "import_ok": true,
+        "requested_python": "/home/AI_POC/venvs/debalekha/bin/python",
+        "python_executable": "/home/AI_POC/venvs/debalekha/bin/python",
+        "returncode": 0,
+        "stdout": "/home/AI_POC/venvs/debalekha/bin/python\nTrue\n",
+        "stderr_preview": "",
+        "error": ""
+      }
+    },
+    "returncode": 0,
+    "stdout_preview": "",
+    "stderr_preview": "/home/AI_POC/venvs/debalekha/lib/python3.12/site-packages/rfdetr/models/weights.py:258: FutureWarning: target=True is deprecated since `v0.8`; use `TargetMode.ARGS_REMAP` instead. Will be removed in `v1.0`.\n  @deprecated(target=True, args_mapping={\"train_config\": None}, deprecated_in=\"1.7.0\", remove_in=\"1.9.0\", num_warns=-1)\n/home/AI_POC/infragraph-ai/src/live_rfdetr_detector.py:199: FutureWarning: The `RFDETRBase` was deprecated since v1.7.0. It will be removed in v2.0.0.\n  m = model_cls(**kwargs)\n[2026-07-23 22:59:05] [WARNING] rf-detr - Checkpoint has 8 classes but model is configured for 90. Using checkpoint class count (8). Pass num_classes=8 to suppress this warning.\n[2026-07-23 22:59:05] [WARNING] rf-detr - load_pretrain_weights: args.num_queries absent; inferred ckpt_num_queries=300 from tensor rows 3900 \u00f7 ckpt_group_detr=13.\n[2026-07-23 22:59:05] [WARNING] rf-detr - Pretrained weights at '/home/AI_POC/infragraph-ai/model_artifacts/rfdetr_v3/checkpoint_best_total.pth' loaded only partially \u2014 this typically produces lower accuracy. 1 model parameter(s) not in checkpoint (left at random init): [_kp_active_mask]. Check that the model configuration (encoder, hidden_dim, out_fea"
+  },
+  "edge_extraction_source": "annotation_connector",
+  "vision_connector_edge_count": 0,
+  "vision_connector_segment_count": 0,
+  "vision_connector_warning": "Connector segment detection error: invalid index to scalar variable.",
+  "vision_connector_debug_overlay": ""
+}

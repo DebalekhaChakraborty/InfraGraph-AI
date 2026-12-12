@@ -1,0 +1,211 @@
+[
+  {
+    "node_id": "RFDET-001",
+    "canonical_id": "RFDET-001",
+    "class_name": "cloud_or_wan",
+    "type": "cloud_or_wan",
+    "bbox": [
+      1282.1,
+      550.3,
+      1350.3,
+      617.9
+    ],
+    "confidence": 0.9665,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-002",
+    "canonical_id": "RFDET-002",
+    "class_name": "server",
+    "type": "server",
+    "bbox": [
+      1240.1,
+      683.2,
+      1308.7,
+      750.5
+    ],
+    "confidence": 0.9627,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-003",
+    "canonical_id": "RFDET-003",
+    "class_name": "database",
+    "type": "database",
+    "bbox": [
+      414.6,
+      433.9,
+      481.8,
+      501.9
+    ],
+    "confidence": 0.9623,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-004",
+    "canonical_id": "RFDET-004",
+    "class_name": "cloud_or_wan",
+    "type": "cloud_or_wan",
+    "bbox": [
+      1282.7,
+      268.0,
+      1349.9,
+      336.0
+    ],
+    "confidence": 0.9589,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-005",
+    "canonical_id": "RFDET-005",
+    "class_name": "cloud_or_wan",
+    "type": "cloud_or_wan",
+    "bbox": [
+      735.4,
+      616.6,
+      804.9,
+      684.4
+    ],
+    "confidence": 0.9572,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-006",
+    "canonical_id": "RFDET-006",
+    "class_name": "server",
+    "type": "server",
+    "bbox": [
+      1058.5,
+      384.1,
+      1127.2,
+      451.4
+    ],
+    "confidence": 0.9569,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-007",
+    "canonical_id": "RFDET-007",
+    "class_name": "firewall",
+    "type": "firewall",
+    "bbox": [
+      1058.5,
+      582.6,
+      1127.3,
+      650.5
+    ],
+    "confidence": 0.9556,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-008",
+    "canonical_id": "RFDET-008",
+    "class_name": "firewall",
+    "type": "firewall",
+    "bbox": [
+      736.0,
+      285.2,
+      803.6,
+      353.3
+    ],
+    "confidence": 0.9518,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-009",
+    "canonical_id": "RFDET-009",
+    "class_name": "router",
+    "type": "router",
+    "bbox": [
+      105.7,
+      549.8,
+      174.4,
+      618.0
+    ],
+    "confidence": 0.9496,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-010",
+    "canonical_id": "RFDET-010",
+    "class_name": "firewall",
+    "type": "firewall",
+    "bbox": [
+      736.3,
+      451.0,
+      804.0,
+      519.2
+    ],
+    "confidence": 0.9483,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-011",
+    "canonical_id": "RFDET-011",
+    "class_name": "router",
+    "type": "router",
+    "bbox": [
+      106.1,
+      317.8,
+      174.1,
+      386.1
+    ],
+    "confidence": 0.9472,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  }
+]

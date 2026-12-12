@@ -63,6 +63,7 @@ def run_agentic_incident_flow(
     selected_diagram_id: str | None = None,
     scenario_id: str | None = None,
     prefer_qwen: bool = True,
+    remediation_provider: str | None = None,
     mode: str = "demo",
 ) -> dict:
     """
@@ -372,22 +373,39 @@ def run_agentic_incident_flow(
             rca_source=rca_source,
             gnn_result=gnn_result or None,
         )
-        remediation_result = _tools.generate_ai_remediation(rem_ctx, prefer_qwen=prefer_qwen)
+        remediation_result = _tools.generate_ai_remediation(
+            rem_ctx,
+            prefer_qwen=prefer_qwen,
+            provider=remediation_provider,
+        )
         remediation_source = remediation_result.get("source", "unknown")
         used_qwen          = remediation_source == "qwen_vllm"
+        used_gemini        = remediation_source == "gemini_vertex"
+        provider_label     = "Gemini/Vertex AI" if remediation_provider == "gemini" else "Qwen/vLLM"
 
         steps.append(_step(
             6, "Remediation Agent",
-            "Generate SOP-grounded remediation using Qwen/vLLM or template fallback",
+            f"Generate SOP-grounded remediation using {provider_label} or template fallback",
             "generate_ai_remediation",
             "success" if (remediation_result.get("ok") or "template" in remediation_source) else "warning",
             t0,
-            f"Remediation generated. Source: {remediation_source}. Qwen/vLLM: {used_qwen}.",
+            f"Remediation generated. Source: {remediation_source}. Provider: {provider_label}.",
             evidence=[
                 f"Remediation source: {remediation_source}",
-                "Qwen/vLLM: yes" if used_qwen else "Qwen/vLLM: no — template fallback used",
+                (
+                    "Gemini/Vertex AI: yes"
+                    if used_gemini
+                    else "Qwen/vLLM: yes"
+                    if used_qwen
+                    else f"{provider_label}: no — template fallback used"
+                ),
             ] + ([f"Error: {remediation_result.get('error')}"] if remediation_result.get("error") else []),
-            payload={"source": remediation_source, "qwen_used": used_qwen},
+            payload={
+                "source": remediation_source,
+                "provider": remediation_provider or ("qwen" if prefer_qwen else "template"),
+                "qwen_used": used_qwen,
+                "gemini_used": used_gemini,
+            },
         ))
     except Exception as exc:
         remediation_result = {"source": "error", "ok": False, "error": str(exc), "response": {}}

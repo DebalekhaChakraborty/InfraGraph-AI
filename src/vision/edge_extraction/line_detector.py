@@ -108,7 +108,12 @@ def detect_connector_segments(image_path: "str | Path") -> dict:
         segments: list[dict] = []
         if lines is not None:
             for i, line in enumerate(lines, 1):
-                x1, y1, x2, y2 = int(line[0][0]), int(line[0][1]), int(line[0][2]), int(line[0][3])
+                # OpenCV 4 commonly returns (N, 1, 4), while OpenCV 5 may
+                # return (N, 4). Flatten each row so both layouts work.
+                coords = np.asarray(line).reshape(-1)
+                if coords.size < 4:
+                    continue
+                x1, y1, x2, y2 = (int(value) for value in coords[:4])
                 length = math.hypot(x2 - x1, y2 - y1)
                 if length < min_line_length:
                     continue

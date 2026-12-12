@@ -300,6 +300,7 @@ def generate_resolution_plan(
     context: dict,
     scope: str = "enterprise",
     prefer_qwen: bool = True,
+    provider: str | None = None,
     base_url: str | None = None,
     model: str | None = None,
     timeout: int | None = None,
@@ -330,7 +331,28 @@ def generate_resolution_plan(
     model = config["model"]
     timeout = config["timeout"]
 
-    if prefer_qwen and check_vllm_available(base_url, timeout=min(timeout, 5)):
+    resolved_provider = (provider or ("qwen" if prefer_qwen else "template")).strip().lower()
+
+    if resolved_provider == "gemini":
+        from .gemini_client import generate_remediation_with_gemini
+
+        gemini_result = generate_remediation_with_gemini(ctx)
+        if gemini_result.get("ok"):
+            return gemini_result
+        gemini_err = gemini_result.get("error", "Gemini returned ok=False")
+        print(f"Gemini failed, falling back to template: {gemini_err}")
+        template_result = generate_template_remediation(ctx)
+        return {
+            "source": "template_fallback",
+            "model": "—",
+            "ok": bool(template_result),
+            "response": template_result,
+            "error": "",
+            "gemini_error": gemini_err,
+            "raw": "",
+        }
+
+    if resolved_provider == "qwen" and check_vllm_available(base_url, timeout=min(timeout, 5)):
         qwen_result = generate_remediation_with_qwen(ctx, base_url=base_url, model=model, timeout=timeout)
         if qwen_result.get("ok"):
             return qwen_result

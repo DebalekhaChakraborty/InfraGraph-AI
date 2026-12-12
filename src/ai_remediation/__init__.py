@@ -20,6 +20,11 @@ from .qwen_client     import (
     generate_resolution_plan,
 )
 from .template_mode   import generate_template_remediation
+from .gemini_client   import (
+    check_gemini_available,
+    generate_remediation_with_gemini,
+    get_gemini_runtime_config,
+)
 from .response_schema import (
     make_remediation_input,
     empty_remediation_output,
@@ -32,6 +37,9 @@ __all__ = [
     "generate_remediation_with_qwen",
     "check_vllm_available",
     "get_qwen_runtime_config",
+    "generate_remediation_with_gemini",
+    "check_gemini_available",
+    "get_gemini_runtime_config",
     "generate_template_remediation",
     "make_remediation_input",
     "empty_remediation_output",

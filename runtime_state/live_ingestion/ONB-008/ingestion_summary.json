@@ -1,0 +1,189 @@
+{
+  "diagram_id": "app_db_topology",
+  "run_id": "ONB-008",
+  "source": "live_rfdetr_subprocess",
+  "detection_source": "LIVE_RFDETR_INFERENCE",
+  "runtime_mode": "LIVE_RFDETR_INFERENCE",
+  "node_count": 12,
+  "edge_count": 14,
+  "annotation_preview": {
+    "rendered": false,
+    "boxes_rendered": 0,
+    "boxes_skipped": 0,
+    "boxes_skipped_large": 0,
+    "connectors_rendered": 0,
+    "connectors_skipped": 0,
+    "connectors_skipped_long": 0,
+    "overlay_mode": "clean",
+    "draw_connectors": false,
+    "renderer_version": "v3_clean_overlay_v1"
+  },
+  "rfdetr_inference_time_s": 4.316,
+  "rfdetr_error": "",
+  "use_live_rfdetr": true,
+  "rfdetr_subprocess": {
+    "ok": true,
+    "source": "live_rfdetr_subprocess",
+    "detector": "RF-DETR",
+    "python_executable": "/home/AI_POC/venvs/debalekha/bin/python",
+    "checkpoint_path": "/home/AI_POC/infragraph-ai/model_artifacts/rfdetr_v3/checkpoint_best_total.pth",
+    "checkpoint_load_strategy": "constructor_pretrain_weights",
+    "model_class": "RFDETRBase",
+    "image_path": "/home/AI_POC/infragraph-ai/assets/onboarding/ONB-008/original.png",
+    "inference_runtime_ms": 4316,
+    "inference_strategy": "predict(image)",
+    "detections": [
+      {
+        "label": "cloud_or_wan",
+        "device_type": "cloud_or_wan",
+        "confidence": 0.9665,
+        "bbox": {
+          "x1": 1282.1,
+          "y1": 550.3,
+          "x2": 1350.3,
+          "y2": 617.9
+        }
+      },
+      {
+        "label": "server",
+        "device_type": "server",
+        "confidence": 0.9627,
+        "bbox": {
+          "x1": 1240.1,
+          "y1": 683.2,
+          "x2": 1308.7,
+          "y2": 750.5
+        }
+      },
+      {
+        "label": "database",
+        "device_type": "database",
+        "confidence": 0.9623,
+        "bbox": {
+          "x1": 414.6,
+          "y1": 433.9,
+          "x2": 481.8,
+          "y2": 501.9
+        }
+      },
+      {
+        "label": "cloud_or_wan",
+        "device_type": "cloud_or_wan",
+        "confidence": 0.9589,
+        "bbox": {
+          "x1": 1282.7,
+          "y1": 268.0,
+          "x2": 1349.9,
+          "y2": 336.0
+        }
+      },
+      {
+        "label": "cloud_or_wan",
+        "device_type": "cloud_or_wan",
+        "confidence": 0.9572,
+        "bbox": {
+          "x1": 735.4,
+          "y1": 616.6,
+          "x2": 804.9,
+          "y2": 684.4
+        }
+      },
+      {
+        "label": "server",
+        "device_type": "server",
+        "confidence": 0.9569,
+        "bbox": {
+          "x1": 1058.5,
+          "y1": 384.1,
+          "x2": 1127.2,
+          "y2": 451.4
+        }
+      },
+      {
+        "label": "firewall",
+        "device_type": "firewall",
+        "confidence": 0.9556,
+        "bbox": {
+          "x1": 1058.5,
+          "y1": 582.6,
+          "x2": 1127.3,
+          "y2": 650.5
+        }
+      },
+      {
+        "label": "firewall",
+        "device_type": "firewall",
+        "confidence": 0.9518,
+        "bbox": {
+          "x1": 736.0,
+          "y1": 285.2,
+          "x2": 803.6,
+          "y2": 353.3
+        }
+      },
+      {
+        "label": "router",
+        "device_type": "router",
+        "confidence": 0.9496,
+        "bbox": {
+          "x1": 105.7,
+          "y1": 549.8,
+          "x2": 174.4,
+          "y2": 618.0
+        }
+      },
+      {
+        "label": "firewall",
+        "device_type": "firewall",
+        "confidence": 0.9483,
+        "bbox": {
+          "x1": 736.3,
+          "y1": 451.0,
+          "x2": 804.0,
+          "y2": 519.2
+        }
+      },
+      {
+        "label": "router",
+        "device_type": "router",
+        "confidence": 0.9472,
+        "bbox": {
+          "x1": 106.1,
+          "y1": 317.8,
+          "x2": 174.1,
+          "y2": 386.1
+        }
+      }
+    ],
+    "annotated_image_path": "/tmp/infragraph_rfdetr_se5vc4ey/infragraph_rfdetr_overlay.png",
+    "detector_runtime_mode": "live_rfdetr_subprocess",
+    "python_resolution": {
+      "python_resolution_mode": "env",
+      "python_executable": "/home/AI_POC/venvs/debalekha/bin/python",
+      "requested_detector_python": "/home/AI_POC/venvs/debalekha/bin/python",
+      "resolved_detector_python": "/home/AI_POC/venvs/debalekha/bin/python",
+      "resolved_from_env": true,
+      "resolved_from_path": false,
+      "streamlit_python": "/home/AI_POC/venvs/debalekha/bin/python",
+      "fallback_reason": "",
+      "runtime": {
+        "ok": true,
+        "import_ok": true,
+        "requested_python": "/home/AI_POC/venvs/debalekha/bin/python",
+        "python_executable": "/home/AI_POC/venvs/debalekha/bin/python",
+        "returncode": 0,
+        "stdout": "/home/AI_POC/venvs/debalekha/bin/python\nTrue\n",
+        "stderr_preview": "",
+        "error": ""
+      }
+    },
+    "returncode": 0,
+    "stdout_preview": "",
+    "stderr_preview": "/home/AI_POC/venvs/debalekha/lib/python3.12/site-packages/rfdetr/models/weights.py:258: FutureWarning: target=True is deprecated since `v0.8`; use `TargetMode.ARGS_REMAP` instead. Will be removed in `v1.0`.\n  @deprecated(target=True, args_mapping={\"train_config\": None}, deprecated_in=\"1.7.0\", remove_in=\"1.9.0\", num_warns=-1)\n/home/AI_POC/infragraph-ai/src/live_rfdetr_detector.py:199: FutureWarning: The `RFDETRBase` was deprecated since v1.7.0. It will be removed in v2.0.0.\n  m = model_cls(**kwargs)\n[2026-07-24 15:41:31] [WARNING] rf-detr - Checkpoint has 8 classes but model is configured for 90. Using checkpoint class count (8). Pass num_classes=8 to suppress this warning.\n[2026-07-24 15:41:31] [WARNING] rf-detr - load_pretrain_weights: args.num_queries absent; inferred ckpt_num_queries=300 from tensor rows 3900 \u00f7 ckpt_group_detr=13.\n[2026-07-24 15:41:31] [WARNING] rf-detr - Pretrained weights at '/home/AI_POC/infragraph-ai/model_artifacts/rfdetr_v3/checkpoint_best_total.pth' loaded only partially \u2014 this typically produces lower accuracy. 1 model parameter(s) not in checkpoint (left at random init): [_kp_active_mask]. Check that the model configuration (encoder, hidden_dim, out_fea"
+  },
+  "edge_extraction_source": "annotation_connector",
+  "vision_connector_edge_count": 0,
+  "vision_connector_segment_count": 0,
+  "vision_connector_warning": "Connector segment detection error: invalid index to scalar variable.",
+  "vision_connector_debug_overlay": ""
+}

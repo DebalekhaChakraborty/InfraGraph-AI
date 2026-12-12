@@ -28,3 +28,10 @@ training/verl_grpo/runs/qwen3_4b_grpo_lora_amd_saved/global_step_8/actor/model_w
 
 # Agent run outputs — ephemeral per-run state, not versioned
 runtime_state/agent_runs/
+runtime_state/native_overlays/
+
+# Native frontend build output and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/

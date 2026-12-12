@@ -97,34 +97,49 @@ The LLM is not allowed to invent devices, invent topology, or decide root cause.
 
 ## Quickstart
 
-### Streamlit Cockpit
+### Native React + FastAPI Cockpit
 
-Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements/requirements-streamlit.txt
-python -m streamlit run app/streamlit_app.py
-```
-
-Bash:
+The native cockpit mirrors the InfraGraph workflow without a Streamlit runtime:
+diagram intelligence, live onboarding, topology RCA, enterprise absorption,
+Enterprise GNN RCA, remediation, Agentic Ops, governance, ITSM draft, and the
+global InfraGraph Aegis copilot.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements/requirements-streamlit.txt
-python -m streamlit run app/streamlit_app.py
+npm --prefix frontend install
+/home/AI_POC/venvs/debalekha/bin/python -m pip install -r backend/requirements-native.txt
+./run_native.sh
 ```
+
+The frontend runs on `http://localhost:5173`; its FastAPI backend runs on
+`http://localhost:8600`. The frontend proxies `/api`, so only port `5173` needs
+to be opened in a browser.
 
 Optional detector/runtime packages:
 
 ```bash
-python -m pip install -r requirements/requirements-vision.txt
-python -m pip install -r requirements/requirements-rfdetr-runtime.txt
+/home/AI_POC/venvs/debalekha/bin/python -m pip install -r requirements/requirements-vision.txt
+# This VM is CPU-only. Install CPU PyTorch first to avoid CUDA dependencies.
+/home/AI_POC/venvs/debalekha/bin/python -m pip install torch torchvision \
+  --index-url https://download.pytorch.org/whl/cpu
+/home/AI_POC/venvs/debalekha/bin/python -m pip install \
+  -r requirements/requirements-rfdetr-runtime.txt
 ```
+
+### Streamlit Comparison Cockpit
+
+The original Streamlit implementation remains available as a behavior and visual
+comparison during native rollout.
+
+```bash
+/home/AI_POC/venvs/debalekha/bin/python -m pip install \
+  -r requirements/requirements-streamlit.txt
+./run_infragraph.sh
+```
+
+The comparison cockpit runs on `http://localhost:8501`.
+
+The native workflow mapping and promotion criteria are documented in
+[`docs/native_feature_parity.md`](docs/native_feature_parity.md).
 
 Build local vector memory:
 
@@ -218,6 +233,23 @@ export INFRAGRAPH_QWEN_MODEL=Qwen/Qwen3-4B
 export INFRAGRAPH_LORA_ADAPTER_PATH=model_artifacts/qwen3_grpo_lora_adapter
 python -m streamlit run app/streamlit_app.py
 ```
+
+### Gemini Remediation (Native V2 Agentic Ops Only)
+
+The React/FastAPI Agentic Ops Orchestrator also supports Gemini through Vertex
+AI. This option is not added to the Streamlit interface. Authentication uses
+Google Application Default Credentials, matching the Seraphim runtime:
+
+```bash
+export INFRAGRAPH_GEMINI_PROJECT=ai-and-automation-coe
+export INFRAGRAPH_GEMINI_LOCATION=us-central1
+export INFRAGRAPH_GEMINI_MODEL=gemini-2.5-flash
+```
+
+If `INFRAGRAPH_GEMINI_PROJECT` is omitted, the native backend uses the project
+resolved by Application Default Credentials. Gemini output is schema-validated
+and falls back to the deterministic remediation template when unavailable or
+invalid.
 
 ### Large Model Artifacts / Git LFS
 

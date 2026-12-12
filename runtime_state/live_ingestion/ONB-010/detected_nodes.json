@@ -1,121 +1,135 @@
 [
   {
-    "node_id": "WAN-ISP-01",
-    "canonical_id": "WAN-ISP-01",
-    "class_name": "cloud_or_wan",
-    "type": "cloud_or_wan",
+    "node_id": "RFDET-001",
+    "canonical_id": "RFDET-001",
+    "class_name": "cls0",
+    "type": "server",
     "bbox": [
-      78,
-      285,
-      146,
-      353
+      329.4,
+      318.5,
+      398.6,
+      386.1
     ],
-    "confidence": 0.88,
+    "confidence": 0.9636,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "Internet/ISP",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   },
   {
-    "node_id": "WAN-ISP-02",
-    "canonical_id": "WAN-ISP-02",
-    "class_name": "cloud_or_wan",
-    "type": "cloud_or_wan",
+    "node_id": "RFDET-002",
+    "canonical_id": "RFDET-002",
+    "class_name": "cls0",
+    "type": "server",
     "bbox": [
-      78,
-      592,
-      146,
-      660
+      1058.0,
+      368.1,
+      1126.0,
+      435.4
     ],
-    "confidence": 0.88,
+    "confidence": 0.963,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "Internet/ISP",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   },
   {
-    "node_id": "WAN-MPLS-CORE",
-    "canonical_id": "WAN-MPLS-CORE",
-    "class_name": "cloud_or_wan",
-    "type": "cloud_or_wan",
+    "node_id": "RFDET-003",
+    "canonical_id": "RFDET-003",
+    "class_name": "cls0",
+    "type": "server",
     "bbox": [
-      568,
-      434,
-      636,
-      502
+      834.3,
+      550.6,
+      902.5,
+      617.6
     ],
-    "confidence": 0.88,
+    "confidence": 0.9599,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "WAN Core",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   },
   {
-    "node_id": "WAN-PE-01",
-    "canonical_id": "WAN-PE-01",
-    "class_name": "router",
-    "type": "router",
+    "node_id": "RFDET-004",
+    "canonical_id": "RFDET-004",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
     "bbox": [
-      330,
-      318,
-      398,
-      386
+      77.3,
+      285.0,
+      146.6,
+      352.7
     ],
-    "confidence": 0.88,
+    "confidence": 0.9559,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "WAN PE",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   },
   {
-    "node_id": "WAN-PE-02",
-    "canonical_id": "WAN-PE-02",
-    "class_name": "router",
-    "type": "router",
+    "node_id": "RFDET-005",
+    "canonical_id": "RFDET-005",
+    "class_name": "switch",
+    "type": "switch",
     "bbox": [
-      834,
-      550,
-      902,
-      618
+      1169.8,
+      517.3,
+      1238.9,
+      584.4
     ],
-    "confidence": 0.88,
+    "confidence": 0.9549,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "WAN PE",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   },
   {
-    "node_id": "DC-RTR-01",
-    "canonical_id": "DC-RTR-01",
-    "class_name": "router",
-    "type": "router",
+    "node_id": "RFDET-006",
+    "canonical_id": "RFDET-006",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
     "bbox": [
-      1058,
-      368,
-      1126,
-      436
+      77.6,
+      592.5,
+      146.4,
+      659.6
     ],
-    "confidence": 0.88,
-    "is_shared_entity": true,
+    "confidence": 0.9535,
+    "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "DC Edge",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   },
   {
-    "node_id": "DC-FW-01",
-    "canonical_id": "DC-FW-01",
-    "class_name": "firewall",
-    "type": "firewall",
+    "node_id": "RFDET-007",
+    "canonical_id": "RFDET-007",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
     "bbox": [
-      1170,
-      517,
-      1238,
-      585
+      567.3,
+      434.3,
+      636.2,
+      501.8
     ],
-    "confidence": 0.88,
-    "is_shared_entity": true,
+    "confidence": 0.9526,
+    "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "DC Edge",
-    "source": "Verified Annotation Overlay"
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
   }
 ]

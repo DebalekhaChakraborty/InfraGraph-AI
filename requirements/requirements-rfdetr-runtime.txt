@@ -1,9 +1,10 @@
 # InfraGraph AI — RF-DETR detector runtime
-# Install in the detector/base environment, not necessarily the Streamlit venv.
+# Install in the configured detector environment.
+# On a CPU-only Linux host, install torch and torchvision from
+# https://download.pytorch.org/whl/cpu before installing this file.
 
 rfdetr
 pillow>=10.0.0
 opencv-python-headless>=4.8.0
 numpy>=1.24.0
 matplotlib>=3.7.0
-

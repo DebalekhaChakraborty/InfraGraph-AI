@@ -158,30 +158,49 @@ def resolve_rfdetr_python_details() -> dict:
             "runtime": check_rfdetr_runtime("python"),
         }
 
+    current_runtime = check_rfdetr_runtime(sys.executable)
+    if current_runtime.get("ok"):
+        return {
+            "python_resolution_mode": "application_python",
+            "python_executable": sys.executable,
+            "requested_detector_python": "application python",
+            "resolved_detector_python": sys.executable,
+            "resolved_from_env": False,
+            "resolved_from_path": False,
+            "streamlit_python": sys.executable,
+            "fallback_reason": "",
+            "runtime": current_runtime,
+        }
+
     for candidate in COMMON_PYTHON_CANDIDATES:
         if Path(candidate).exists():
-            return {
-                "python_resolution_mode": "common_candidate",
-                "python_executable": candidate,
-                "requested_detector_python": "common detector candidates",
-                "resolved_detector_python": candidate,
-                "resolved_from_env": False,
-                "resolved_from_path": False,
-                "streamlit_python": sys.executable,
-                "fallback_reason": "INFRAGRAPH_RFDETR_PYTHON unset and INFRAGRAPH_RFDETR_USE_PATH_PYTHON is not 1",
-                "runtime": check_rfdetr_runtime(candidate),
-            }
+            candidate_runtime = check_rfdetr_runtime(candidate)
+            if candidate_runtime.get("ok"):
+                return {
+                    "python_resolution_mode": "common_candidate",
+                    "python_executable": candidate,
+                    "requested_detector_python": "common detector candidates",
+                    "resolved_detector_python": candidate,
+                    "resolved_from_env": False,
+                    "resolved_from_path": False,
+                    "streamlit_python": sys.executable,
+                    "fallback_reason": "Application Python does not provide RF-DETR",
+                    "runtime": candidate_runtime,
+                }
 
     return {
-        "python_resolution_mode": "streamlit_python",
+        "python_resolution_mode": "application_python",
         "python_executable": sys.executable,
-        "requested_detector_python": "streamlit python",
+        "requested_detector_python": "application python",
         "resolved_detector_python": sys.executable,
         "resolved_from_env": False,
         "resolved_from_path": False,
         "streamlit_python": sys.executable,
-        "fallback_reason": "No configured or common detector Python found; using Streamlit Python",
-        "runtime": check_rfdetr_runtime(sys.executable),
+        "fallback_reason": (
+            "No RF-DETR-capable external Python was found; using the application Python "
+            "so missing dependencies are reported from the configured environment"
+        ),
+        "runtime": current_runtime,
     }
 
 

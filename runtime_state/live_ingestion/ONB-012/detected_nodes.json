@@ -1,192 +1,172 @@
 [
   {
-    "node_id": "RFDET-001",
-    "canonical_id": "RFDET-001",
+    "node_id": "APP-LB-01",
+    "canonical_id": "APP-LB-01",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
+    "bbox": [
+      414,
+      434,
+      482,
+      502
+    ],
+    "confidence": 0.88,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "App Ingress",
+    "source": "Verified Annotation Overlay"
+  },
+  {
+    "node_id": "APP-01",
+    "canonical_id": "APP-01",
     "class_name": "server",
     "type": "server",
     "bbox": [
-      1239.8,
-      683.3,
-      1308.6,
-      750.6
+      736,
+      285,
+      804,
+      353
     ],
-    "confidence": 0.9641,
+    "confidence": 0.88,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "App Tier",
+    "source": "Verified Annotation Overlay"
   },
   {
-    "node_id": "RFDET-002",
-    "canonical_id": "RFDET-002",
-    "class_name": "cloud_or_wan",
-    "type": "cloud_or_wan",
+    "node_id": "APP-02",
+    "canonical_id": "APP-02",
+    "class_name": "server",
+    "type": "server",
     "bbox": [
-      735.7,
-      617.2,
-      804.8,
-      685.1
+      736,
+      451,
+      804,
+      519
     ],
-    "confidence": 0.9609,
+    "confidence": 0.88,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "App Tier",
+    "source": "Verified Annotation Overlay"
   },
   {
-    "node_id": "RFDET-003",
-    "canonical_id": "RFDET-003",
+    "node_id": "APP-03",
+    "canonical_id": "APP-03",
+    "class_name": "server",
+    "type": "server",
+    "bbox": [
+      736,
+      550,
+      804,
+      618
+    ],
+    "confidence": 0.88,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "App Tier",
+    "source": "Verified Annotation Overlay"
+  },
+  {
+    "node_id": "SERVICE-API-01",
+    "canonical_id": "SERVICE-API-01",
+    "class_name": "service",
+    "type": "service",
+    "bbox": [
+      736,
+      617,
+      804,
+      685
+    ],
+    "confidence": 0.88,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "App Tier",
+    "source": "Verified Annotation Overlay"
+  },
+  {
+    "node_id": "DB-MASTER",
+    "canonical_id": "DB-MASTER",
     "class_name": "database",
     "type": "database",
     "bbox": [
-      414.5,
-      433.9,
-      481.7,
-      501.7
+      1058,
+      384,
+      1126,
+      452
     ],
-    "confidence": 0.9605,
+    "confidence": 0.88,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "DB Tier",
+    "source": "Verified Annotation Overlay"
   },
   {
-    "node_id": "RFDET-004",
-    "canonical_id": "RFDET-004",
+    "node_id": "DB-CACHE-01",
+    "canonical_id": "DB-CACHE-01",
     "class_name": "server",
     "type": "server",
     "bbox": [
-      1058.7,
-      384.0,
-      1125.8,
-      451.5
+      1058,
+      583,
+      1126,
+      651
     ],
-    "confidence": 0.9599,
+    "confidence": 0.88,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "DB Tier",
+    "source": "Verified Annotation Overlay"
   },
   {
-    "node_id": "RFDET-005",
-    "canonical_id": "RFDET-005",
-    "class_name": "firewall",
-    "type": "firewall",
+    "node_id": "DB-REPLICA-01",
+    "canonical_id": "DB-REPLICA-01",
+    "class_name": "database",
+    "type": "database",
     "bbox": [
-      1057.9,
-      582.6,
-      1127.3,
-      650.6
+      1240,
+      683,
+      1308,
+      751
     ],
-    "confidence": 0.9538,
+    "confidence": 0.88,
     "is_shared_entity": false,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "DB Tier",
+    "source": "Verified Annotation Overlay"
   },
   {
-    "node_id": "RFDET-006",
-    "canonical_id": "RFDET-006",
-    "class_name": "firewall",
-    "type": "firewall",
+    "node_id": "DC-CORE-SW-01",
+    "canonical_id": "DC-CORE-SW-01",
+    "class_name": "switch",
+    "type": "switch",
     "bbox": [
-      736.7,
-      550.0,
-      803.9,
-      617.7
+      106,
+      318,
+      174,
+      386
     ],
-    "confidence": 0.9506,
-    "is_shared_entity": false,
+    "confidence": 0.88,
+    "is_shared_entity": true,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "Network",
+    "source": "Verified Annotation Overlay"
   },
   {
-    "node_id": "RFDET-007",
-    "canonical_id": "RFDET-007",
-    "class_name": "firewall",
-    "type": "firewall",
+    "node_id": "DC-AGG-SW-01",
+    "canonical_id": "DC-AGG-SW-01",
+    "class_name": "switch",
+    "type": "switch",
     "bbox": [
-      736.0,
-      285.4,
-      803.7,
-      353.4
+      106,
+      550,
+      174,
+      618
     ],
-    "confidence": 0.9505,
-    "is_shared_entity": false,
+    "confidence": 0.88,
+    "is_shared_entity": true,
     "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
-  },
-  {
-    "node_id": "RFDET-008",
-    "canonical_id": "RFDET-008",
-    "class_name": "router",
-    "type": "router",
-    "bbox": [
-      105.7,
-      549.7,
-      174.3,
-      618.1
-    ],
-    "confidence": 0.9502,
-    "is_shared_entity": false,
-    "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
-  },
-  {
-    "node_id": "RFDET-009",
-    "canonical_id": "RFDET-009",
-    "class_name": "router",
-    "type": "router",
-    "bbox": [
-      106.0,
-      317.8,
-      174.1,
-      386.2
-    ],
-    "confidence": 0.9481,
-    "is_shared_entity": false,
-    "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
-  },
-  {
-    "node_id": "RFDET-010",
-    "canonical_id": "RFDET-010",
-    "class_name": "firewall",
-    "type": "firewall",
-    "bbox": [
-      736.8,
-      450.9,
-      803.8,
-      519.2
-    ],
-    "confidence": 0.9452,
-    "is_shared_entity": false,
-    "is_ghost": false,
-    "zone": "",
-    "ip_address": "",
-    "source": "LIVE_RFDETR_INFERENCE",
-    "match_iou": 0.0
+    "zone": "Network",
+    "source": "Verified Annotation Overlay"
   }
 ]

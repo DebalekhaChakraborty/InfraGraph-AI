@@ -1,12 +1,57 @@
 [
   {
     "source": "WAN-MPLS-CORE",
+    "target": "BR-SW-01",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.54,
+    "connector_id": "SEG-010",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "BR-SW-01",
+    "target": "BR-WRK-01",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.446,
+    "connector_id": "SEG-017",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "BR-SW-01",
+    "target": "BR-WRK-03",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.491,
+    "connector_id": "SEG-019",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "BR-SW-01",
+    "target": "BR-WRK-02",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.409,
+    "connector_id": "SEG-056",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "BR-SW-01",
+    "target": "BR-APP-01",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.382,
+    "connector_id": "SEG-057",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "WAN-MPLS-CORE",
     "target": "BR-RTR-01",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
-    "connector_id": "edge_000",
-    "source_type": "annotation_connector"
+    "confidence": 0.394,
+    "connector_id": "SEG-068",
+    "source_type": "vision_connector_extraction"
   },
   {
     "source": "BR-RTR-01",
@@ -24,42 +69,6 @@
     "label": "",
     "confidence": 0.78,
     "connector_id": "edge_002",
-    "source_type": "annotation_connector"
-  },
-  {
-    "source": "BR-SW-01",
-    "target": "BR-APP-01",
-    "relationship": "connected_to",
-    "label": "",
-    "confidence": 0.78,
-    "connector_id": "edge_003",
-    "source_type": "annotation_connector"
-  },
-  {
-    "source": "BR-SW-01",
-    "target": "BR-WRK-01",
-    "relationship": "connected_to",
-    "label": "",
-    "confidence": 0.78,
-    "connector_id": "edge_004",
-    "source_type": "annotation_connector"
-  },
-  {
-    "source": "BR-SW-01",
-    "target": "BR-WRK-02",
-    "relationship": "connected_to",
-    "label": "",
-    "confidence": 0.78,
-    "connector_id": "edge_005",
-    "source_type": "annotation_connector"
-  },
-  {
-    "source": "BR-SW-01",
-    "target": "BR-WRK-03",
-    "relationship": "connected_to",
-    "label": "",
-    "confidence": 0.78,
-    "connector_id": "edge_006",
     "source_type": "annotation_connector"
   }
 ]

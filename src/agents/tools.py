@@ -580,6 +580,7 @@ def build_remediation_context(
 def generate_ai_remediation(
     context: dict,
     prefer_qwen: bool = True,
+    provider: str | None = None,
     base_url: str | None = None,
     model:    str | None = None,
     timeout:  int | None = None,
@@ -606,6 +607,7 @@ def generate_ai_remediation(
                 context,
                 scope="enterprise",
                 prefer_qwen=prefer_qwen,
+                provider=provider,
                 base_url=base_url,
                 model=model,
                 timeout=timeout,

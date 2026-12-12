@@ -829,6 +829,482 @@ pre  { background: rgba(0,0,0,0.04) !important; border-color: rgba(0,0,0,0.1) !i
 </style>
 """
 
+_SERAPHIM_SKIN = """
+<style>
+:root {
+    --seraphim-bg: #020617;
+    --seraphim-panel: #0f172a;
+    --seraphim-panel-soft: #111827;
+    --seraphim-panel-muted: #1e293b;
+    --seraphim-border: rgba(148,163,184,0.18);
+    --seraphim-border-soft: rgba(148,163,184,0.12);
+    --seraphim-text: #f8fafc;
+    --seraphim-muted: #94a3b8;
+    --seraphim-faint: #64748b;
+    --seraphim-primary: #4f46e5;
+    --seraphim-primary-hover: #4338ca;
+    --seraphim-success: #10b981;
+    --seraphim-warning: #f59e0b;
+    --seraphim-danger: #ef4444;
+}
+
+html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+    background: var(--seraphim-bg) !important;
+    color: var(--seraphim-text) !important;
+}
+[data-testid="stAppViewContainer"] > .main {
+    background: var(--seraphim-bg) !important;
+}
+[data-testid="stHeader"] {
+    background: rgba(2,6,23,0.86) !important;
+    border-bottom: 1px solid var(--seraphim-border-soft) !important;
+    backdrop-filter: blur(10px) !important;
+}
+.block-container, [data-testid="stMainBlockContainer"] {
+    max-width: none !important;
+    padding: 1rem 1.5rem 1.5rem !important;
+}
+
+section[data-testid="stSidebar"] {
+    width: 20rem !important;
+    background: var(--seraphim-panel) !important;
+    border-right: 1px solid var(--seraphim-border) !important;
+    box-shadow: 0 0 28px rgba(0,0,0,0.24) !important;
+}
+section[data-testid="stSidebar"] > div {
+    width: 20rem !important;
+    background: var(--seraphim-panel) !important;
+}
+[data-testid="stSidebarContent"], [data-testid="stSidebarUserContent"] {
+    padding: 1rem !important;
+}
+.seraphim-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0 0 0.8rem;
+    border-bottom: 1px solid var(--seraphim-border-soft);
+}
+.seraphim-brand-icon {
+    width: 1.55rem;
+    height: 1.55rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background: linear-gradient(135deg,#6366f1 0%,#0ea5e9 52%,#10b981 100%);
+    box-shadow: 0 10px 24px rgba(79,70,229,0.24);
+}
+.seraphim-brand-title {
+    color: var(--seraphim-text);
+    font-size: 1.02rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+.seraphim-brand-sub {
+    color: var(--seraphim-faint);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-top: 0.12rem;
+    text-transform: uppercase;
+}
+.sb-label {
+    color: var(--seraphim-faint) !important;
+    border-bottom: 1px solid var(--seraphim-border-soft) !important;
+    font-size: 0.62rem !important;
+    letter-spacing: 0.14em !important;
+    margin: 1rem 0 0.45rem !important;
+}
+section[data-testid="stSidebar"] [data-testid="stBaseButton-secondary"],
+section[data-testid="stSidebar"] [data-testid="stBaseButton-primary"] {
+    min-height: 2.45rem !important;
+    justify-content: flex-start !important;
+    padding: 0 0.72rem !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    transition: background 120ms ease, border-color 120ms ease, color 120ms ease !important;
+}
+section[data-testid="stSidebar"] [data-testid="stBaseButton-secondary"] {
+    background: transparent !important;
+    color: #cbd5e1 !important;
+    border: 0 !important;
+    border-left: 4px solid transparent !important;
+    border-bottom: 1px solid rgba(148,163,184,0.09) !important;
+}
+section[data-testid="stSidebar"] [data-testid="stBaseButton-secondary"]:hover {
+    background: rgba(148,163,184,0.08) !important;
+    color: #f8fafc !important;
+    border-left-color: rgba(148,163,184,0.28) !important;
+}
+section[data-testid="stSidebar"] [data-testid="stBaseButton-primary"] {
+    background: rgba(79,70,229,0.18) !important;
+    color: #c7d2fe !important;
+    border: 0 !important;
+    border-left: 4px solid var(--seraphim-primary) !important;
+    border-bottom: 1px solid rgba(148,163,184,0.12) !important;
+}
+section[data-testid="stSidebar"] [data-testid="stBaseButton-primary"] *,
+section[data-testid="stSidebar"] [data-testid="stBaseButton-secondary"] * {
+    color: inherit !important;
+}
+.nav-done-badge {
+    width: 1rem !important;
+    height: 1rem !important;
+    margin-top: 0.9rem !important;
+    margin-right: 0.75rem !important;
+    background: rgba(16,185,129,0.18) !important;
+    border-color: rgba(16,185,129,0.72) !important;
+    color: #34d399 !important;
+}
+.aegis-copilot-fab,
+[data-testid="element-container"]:has(.aegis-copilot-marker) + [data-testid="element-container"] {
+    position: fixed;
+    left: 1.5rem;
+    bottom: 6rem;
+    z-index: 2147483000;
+    width: 3.5rem;
+    height: 3.5rem;
+}
+[data-testid="element-container"]:has(.aegis-copilot-marker) {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 2147482999;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: visible !important;
+}
+.aegis-copilot-marker {
+    display: none !important;
+}
+.aegis-copilot-fab {
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff !important;
+    background: var(--seraphim-primary);
+    border: 4px solid var(--seraphim-panel);
+    box-shadow: 0 22px 42px rgba(0,0,0,0.38), 0 10px 24px rgba(79,70,229,0.30);
+    text-decoration: none !important;
+    transition: transform 140ms ease, background 140ms ease, box-shadow 140ms ease;
+}
+[data-testid="element-container"]:has(.aegis-copilot-marker) + [data-testid="element-container"] div[data-testid="stButton"] {
+    width: 3.5rem !important;
+    height: 3.5rem !important;
+}
+[data-testid="element-container"]:has(.aegis-copilot-marker) + [data-testid="element-container"] button {
+    width: 3.5rem !important;
+    min-width: 3.5rem !important;
+    height: 3.5rem !important;
+    min-height: 3.5rem !important;
+    padding: 0 !important;
+    border-radius: 999px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ffffff !important;
+    background: var(--seraphim-primary) !important;
+    border: 4px solid var(--seraphim-panel) !important;
+    box-shadow: 0 22px 42px rgba(0,0,0,0.38), 0 10px 24px rgba(79,70,229,0.30) !important;
+    font-size: 1.45rem !important;
+    line-height: 1 !important;
+    transition: transform 140ms ease, background 140ms ease, box-shadow 140ms ease !important;
+}
+.aegis-copilot-fab:hover {
+    transform: scale(1.08);
+    background: var(--seraphim-primary-hover);
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+[data-testid="element-container"]:has(.aegis-copilot-marker) + [data-testid="element-container"] button:hover {
+    transform: scale(1.08) !important;
+    background: var(--seraphim-primary-hover) !important;
+    color: #ffffff !important;
+}
+.aegis-copilot-fab svg {
+    width: 1.72rem;
+    height: 1.72rem;
+    color: #ffffff !important;
+}
+.aegis-copilot-fab::after,
+[data-testid="element-container"]:has(.aegis-copilot-marker) + [data-testid="element-container"]::after {
+    content: "InfraGraph Aegis";
+    position: absolute;
+    left: 4.45rem;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    background: #1e293b;
+    color: #ffffff;
+    border: 1px solid var(--seraphim-border);
+    border-radius: 999px;
+    padding: 0.35rem 0.72rem;
+    font-size: 0.64rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.30);
+    transition: opacity 140ms ease;
+}
+.aegis-copilot-fab:hover::after,
+[data-testid="element-container"]:has(.aegis-copilot-marker) + [data-testid="element-container"]:hover::after {
+    opacity: 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--seraphim-text) !important;
+    letter-spacing: 0 !important;
+}
+p, li, label, span, [data-testid="stMarkdownContainer"] {
+    color: #cbd5e1;
+}
+.hero-title {
+    color: var(--seraphim-text) !important;
+    background: none !important;
+    -webkit-text-fill-color: currentColor !important;
+    font-size: 1.45rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0 !important;
+}
+.hero-tagline, .ws-desc, .mode-sub, .dev-note, .chat-hint {
+    color: var(--seraphim-muted) !important;
+}
+.ws-title {
+    color: var(--seraphim-text) !important;
+    font-size: 1.1rem !important;
+    font-weight: 800 !important;
+    padding: 0.9rem 1rem 0.35rem !important;
+    margin: 0 !important;
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-bottom: 0 !important;
+    border-radius: 0.5rem 0.5rem 0 0 !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12) !important;
+}
+.ws-desc {
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-top: 0 !important;
+    border-radius: 0 0 0.5rem 0.5rem !important;
+    padding: 0 1rem 0.9rem !important;
+    margin: 0 0 1rem !important;
+    font-size: 0.76rem !important;
+}
+.ws-rule {
+    border-top: 1px solid var(--seraphim-border-soft) !important;
+}
+
+.card, .report-body, .absorb-card, .prop-card, .traversal-card,
+.rca-row, .info-card, .warn-card, .mode-hero, .mode-gallery,
+.rca-winner {
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-radius: 0.5rem !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.18) !important;
+}
+.card.red, .alert-item.critical {
+    background: rgba(127,29,29,0.18) !important;
+    border-color: rgba(239,68,68,0.34) !important;
+}
+.card.green {
+    background: rgba(6,78,59,0.16) !important;
+    border-color: rgba(16,185,129,0.30) !important;
+}
+.card.blue, .mode-gallery, .prop-card, .traversal-card {
+    background: rgba(30,41,59,0.76) !important;
+    border-color: var(--seraphim-border) !important;
+}
+.section-label {
+    color: var(--seraphim-faint) !important;
+    border-bottom: 1px solid var(--seraphim-border-soft) !important;
+    font-size: 0.64rem !important;
+    letter-spacing: 0.12em !important;
+}
+.badge, .stat-pill, .node-chip, .compare-badge {
+    border-radius: 999px !important;
+    font-size: 0.66rem !important;
+}
+.badge-info, .stat-pill.status {
+    color: #818cf8 !important;
+    background: rgba(79,70,229,0.14) !important;
+    border-color: rgba(79,70,229,0.34) !important;
+}
+.badge-success, .stat-pill.root {
+    color: #34d399 !important;
+    background: rgba(16,185,129,0.12) !important;
+    border-color: rgba(16,185,129,0.30) !important;
+}
+.badge-critical, .stat-pill.incident {
+    color: #f87171 !important;
+    background: rgba(239,68,68,0.12) !important;
+    border-color: rgba(239,68,68,0.32) !important;
+}
+.badge-major, .badge-warn {
+    color: #fbbf24 !important;
+    background: rgba(245,158,11,0.12) !important;
+    border-color: rgba(245,158,11,0.30) !important;
+}
+
+div[data-testid="stTabs"] div[role="tablist"] {
+    gap: 1.5rem !important;
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-radius: 0 !important;
+    padding: 0 1rem !important;
+}
+div[data-testid="stTabs"] button[role="tab"] {
+    min-height: 3rem !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    color: var(--seraphim-muted) !important;
+    font-size: 0.76rem !important;
+    font-weight: 700 !important;
+}
+div[data-testid="stTabs"] button[role="tab"]:hover {
+    background: transparent !important;
+    color: #cbd5e1 !important;
+}
+div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    background: transparent !important;
+    color: #818cf8 !important;
+    box-shadow: inset 0 -2px 0 var(--seraphim-primary) !important;
+}
+div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] p {
+    color: #818cf8 !important;
+}
+
+[data-testid="stMetric"] {
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-radius: 0.5rem !important;
+    padding: 0.82rem 0.95rem !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.18) !important;
+}
+[data-testid="stMetricLabel"] p {
+    color: var(--seraphim-faint) !important;
+    font-size: 0.64rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+}
+[data-testid="stMetricValue"] {
+    color: var(--seraphim-text) !important;
+    font-size: 1.28rem !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stBaseButton-primary"] {
+    background: var(--seraphim-primary) !important;
+    border: 1px solid var(--seraphim-primary) !important;
+    border-radius: 0.38rem !important;
+    color: #ffffff !important;
+    font-size: 0.76rem !important;
+    font-weight: 800 !important;
+    min-height: 2.35rem !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.16) !important;
+}
+[data-testid="stBaseButton-primary"]:hover {
+    background: var(--seraphim-primary-hover) !important;
+    border-color: var(--seraphim-primary-hover) !important;
+}
+[data-testid="stBaseButton-secondary"] {
+    background: var(--seraphim-panel-muted) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-radius: 0.38rem !important;
+    color: #cbd5e1 !important;
+    font-size: 0.76rem !important;
+    font-weight: 700 !important;
+    min-height: 2.35rem !important;
+    box-shadow: none !important;
+}
+[data-testid="stBaseButton-secondary"]:hover {
+    background: #334155 !important;
+    color: #f8fafc !important;
+}
+[data-testid="stBaseButton-primary"] *,
+[data-testid="stBaseButton-secondary"] * {
+    color: inherit !important;
+}
+
+[data-testid="stDataFrame"], [data-testid="stTable"], [data-testid="stExpander"] {
+    border-radius: 0.5rem !important;
+}
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--seraphim-border) !important;
+    background: var(--seraphim-panel) !important;
+}
+[data-testid="stExpander"] {
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+}
+[data-testid="stExpander"] summary {
+    color: #cbd5e1 !important;
+    font-size: 0.78rem !important;
+    font-weight: 800 !important;
+}
+
+input, textarea, select,
+[data-baseweb="select"] > div,
+[data-baseweb="input"] > div,
+[data-baseweb="textarea"] > div {
+    background: #1e293b !important;
+    border-color: var(--seraphim-border) !important;
+    color: var(--seraphim-text) !important;
+    border-radius: 0.38rem !important;
+}
+[data-testid="stFileUploader"] section {
+    background: var(--seraphim-panel) !important;
+    border: 1px dashed var(--seraphim-border) !important;
+    border-radius: 0.5rem !important;
+}
+[data-testid="stAlert"] {
+    background: var(--seraphim-panel) !important;
+    border: 1px solid var(--seraphim-border) !important;
+    border-radius: 0.5rem !important;
+    color: #cbd5e1 !important;
+}
+
+.gm-node, .gm-edge, .absorb-step {
+    border-bottom-color: var(--seraphim-border-soft) !important;
+}
+.gm-id, .alert-node, .prop-title, .rca-winner-title {
+    color: var(--seraphim-text) !important;
+}
+.gm-type, .gm-score, .alert-msg, .alert-time, .prop-body,
+.rca-winner-sub, .rca-winner-meta, .rca-row-label, .rca-row-reason {
+    color: var(--seraphim-muted) !important;
+}
+.rca-winner-node, .rca-row-node.correct {
+    color: #34d399 !important;
+}
+.score-fill, .score-fill.purple {
+    background: var(--seraphim-primary) !important;
+}
+.score-fill.green {
+    background: var(--seraphim-success) !important;
+}
+.score-fill.red {
+    background: var(--seraphim-danger) !important;
+}
+
+@media (max-width: 900px) {
+    section[data-testid="stSidebar"], section[data-testid="stSidebar"] > div {
+        width: 17rem !important;
+    }
+    .block-container, [data-testid="stMainBlockContainer"] {
+        padding: 0.75rem !important;
+    }
+}
+</style>
+"""
+
 
 # ══════════════════════════════════════════════════════════════════════════════
 # DATA LOADERS
@@ -854,7 +1330,7 @@ def load_text(path: str) -> str:
 # ══════════════════════════════════════════════════════════════════════════════
 def _img(path: Path, caption: str = "") -> None:
     if path.exists():
-        st.image(str(path), caption=caption or None, use_container_width=True)
+        st.image(str(path), caption=caption or None, width="stretch")
     else:
         st.markdown(
             f'<div class="warn-card">Image not found: <code>{path.name}</code></div>',
@@ -1225,7 +1701,7 @@ def _render_detection_pair(record: dict) -> None:
         )
         img_p = record.get("image_path", "")
         if img_p and Path(img_p).exists():
-            st.image(img_p, use_container_width=True)
+            st.image(img_p, width="stretch")
         else:
             st.markdown('<div class="warn-card">Image not found</div>', unsafe_allow_html=True)
 
@@ -1252,7 +1728,7 @@ def _render_detection_pair(record: dict) -> None:
                 f'<div class="compare-label">{n_det} device(s) detected</div>',
                 unsafe_allow_html=True,
             )
-            st.image(live_img, use_container_width=True)
+            st.image(live_img, width="stretch")
         elif pred_ok:
             ver = record.get("dataset", "").upper()
             st.markdown(
@@ -1260,7 +1736,7 @@ def _render_detection_pair(record: dict) -> None:
                 f'<div class="compare-label">YOLO v8 — {ver} Detector Output</div>',
                 unsafe_allow_html=True,
             )
-            st.image(pred_p, use_container_width=True)
+            st.image(pred_p, width="stretch")
         elif is_v3:
             st.markdown(
                 '<div class="compare-badge prepared">V3 Prepared</div>'
@@ -1596,6 +2072,15 @@ def _init_v3_state() -> None:
         st.session_state.use_live_rfdetr = True
     if "main_nav" not in st.session_state:
         st.session_state.main_nav = _NAV_PAGES[0]
+    for _key, _default in [
+        ("ops_copilot_open", False),
+        ("agent_copilot_answer", ""),
+        ("agent_copilot_question", ""),
+        ("agent_copilot_response_source", ""),
+        ("agent_copilot_vector_evidence", []),
+    ]:
+        if _key not in st.session_state:
+            st.session_state[_key] = _default
 
 
 def _ss_dict(key: str) -> dict:
@@ -4385,7 +4870,7 @@ def _tab_diagram_outputs_section() -> None:
                 unsafe_allow_html=True,
             )
             if orig_p and Path(orig_p).exists():
-                st.image(orig_p, use_container_width=True)
+                st.image(orig_p, width="stretch")
             else:
                 st.warning("Original image not available.")
         with c2:
@@ -4397,12 +4882,12 @@ def _tab_diagram_outputs_section() -> None:
             )
             _det_ready = det_p and Path(det_p).exists() and det_p != orig_p
             if _det_ready:
-                st.image(det_p, use_container_width=True)
+                st.image(det_p, width="stretch")
             elif is_rfdetr:
-                st.image(orig_p, use_container_width=True)
+                st.image(orig_p, width="stretch")
             elif orig_p and Path(orig_p).exists():
                 st.caption("Detection overlay image not available for this run — showing source diagram.")
-                st.image(orig_p, use_container_width=True)
+                st.image(orig_p, width="stretch")
             else:
                 st.markdown(
                     '<div class="info-card">'
@@ -4421,7 +4906,7 @@ def _tab_diagram_outputs_section() -> None:
                     '<div class="compare-label">Connector Extraction Overlay</div>',
                     unsafe_allow_html=True,
                 )
-                st.image(_conn_dbg, use_container_width=True)
+                st.image(_conn_dbg, width="stretch")
 
     elif view_mode == "Local Graph (Interactive)":
         st.markdown('<div class="section-label">Local Graph</div>', unsafe_allow_html=True)
@@ -4555,7 +5040,7 @@ def _tab_onboard_new_diagram() -> None:
                     with _thumb_col:
                         st.markdown('<div class="compare-badge original">Original</div>',
                                     unsafe_allow_html=True)
-                        st.image(str(img_path), use_container_width=True)
+                        st.image(str(img_path), width="stretch")
                     with _status_col:
                         st.markdown("<div style='height:40px'></div>", unsafe_allow_html=True)
                         _rfdetr_status_placeholder = st.empty()
@@ -5153,7 +5638,7 @@ def _tab_diagram_gallery() -> None:
             unsafe_allow_html=True,
         )
         if img_exists:
-            st.image(img_p, use_container_width=True)
+            st.image(img_p, width="stretch")
         else:
             st.warning(f"Image not found: `{img_p}`")
 
@@ -5170,7 +5655,7 @@ def _tab_diagram_gallery() -> None:
                 f'<div class="compare-label">{src_label} trained detector</div>',
                 unsafe_allow_html=True,
             )
-            st.image(det_p, use_container_width=True)
+            st.image(det_p, width="stretch")
         elif is_v3 and img_exists and ann_exists:
             with st.spinner("Rendering annotation overlay…"):
                 _overlay_path, _overlay_meta = _ensure_annotation_overlay(
@@ -5195,14 +5680,14 @@ def _tab_diagram_gallery() -> None:
                     unsafe_allow_html=True,
                 )
                 try:
-                    st.image(_overlay_path, use_container_width=True)
+                    st.image(_overlay_path, width="stretch")
                 except Exception:
                     st.markdown(
                         '<div class="compare-badge missing">Overlay render corrupted — showing source image.</div>',
                         unsafe_allow_html=True,
                     )
                     if img_exists:
-                        st.image(img_p, use_container_width=True)
+                        st.image(img_p, width="stretch")
             else:
                 st.markdown(
                     '<div class="compare-badge missing">Detection overlay pending.</div>'
@@ -5211,7 +5696,7 @@ def _tab_diagram_gallery() -> None:
                     unsafe_allow_html=True,
                 )
                 if img_exists:
-                    st.image(img_p, use_container_width=True)
+                    st.image(img_p, width="stretch")
         else:
             st.markdown(
                 '<div class="compare-badge missing">Detection overlay pending.</div>'
@@ -5220,7 +5705,7 @@ def _tab_diagram_gallery() -> None:
                 unsafe_allow_html=True,
             )
             if img_exists:
-                st.image(img_p, use_container_width=True)
+                st.image(img_p, width="stretch")
 
     # ── Overlay diagnostics (under Source details expander further below) ─────
     # Store for use in the expander; keyed by gallery_id so it survives re-render
@@ -5347,7 +5832,7 @@ def _tab_local_rca() -> None:
     c_thumb, c_info = st.columns([1, 3])
     with c_thumb:
         if sel_path and Path(sel_path).exists():
-            st.image(sel_path, use_container_width=True)
+            st.image(sel_path, width="stretch")
     with c_info:
         badge_color = _V3_DIAG_COLORS.get(diagram_id, "#64748b")
         n_nodes = len(local_graph.get("nodes", []))

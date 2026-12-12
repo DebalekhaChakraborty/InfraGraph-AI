@@ -1,0 +1,154 @@
+[
+  {
+    "node_id": "RFDET-001",
+    "canonical_id": "RFDET-001",
+    "class_name": "cls0",
+    "type": "server",
+    "bbox": [
+      329.4,
+      318.6,
+      398.6,
+      386.0
+    ],
+    "confidence": 0.9642,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-002",
+    "canonical_id": "RFDET-002",
+    "class_name": "cls0",
+    "type": "server",
+    "bbox": [
+      1058.0,
+      368.1,
+      1125.9,
+      435.3
+    ],
+    "confidence": 0.9632,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-003",
+    "canonical_id": "RFDET-003",
+    "class_name": "cls0",
+    "type": "server",
+    "bbox": [
+      329.8,
+      633.0,
+      398.3,
+      700.7
+    ],
+    "confidence": 0.9606,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-004",
+    "canonical_id": "RFDET-004",
+    "class_name": "cls0",
+    "type": "server",
+    "bbox": [
+      834.4,
+      550.7,
+      902.4,
+      617.7
+    ],
+    "confidence": 0.9591,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-005",
+    "canonical_id": "RFDET-005",
+    "class_name": "switch",
+    "type": "switch",
+    "bbox": [
+      1169.7,
+      517.4,
+      1238.8,
+      584.5
+    ],
+    "confidence": 0.9584,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-006",
+    "canonical_id": "RFDET-006",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
+    "bbox": [
+      77.3,
+      285.1,
+      146.6,
+      352.7
+    ],
+    "confidence": 0.9537,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-007",
+    "canonical_id": "RFDET-007",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
+    "bbox": [
+      567.5,
+      434.3,
+      636.1,
+      501.7
+    ],
+    "confidence": 0.951,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  },
+  {
+    "node_id": "RFDET-008",
+    "canonical_id": "RFDET-008",
+    "class_name": "load_balancer",
+    "type": "load_balancer",
+    "bbox": [
+      77.8,
+      592.5,
+      146.3,
+      659.5
+    ],
+    "confidence": 0.95,
+    "is_shared_entity": false,
+    "is_ghost": false,
+    "zone": "",
+    "ip_address": "",
+    "source": "LIVE_RFDETR_INFERENCE",
+    "match_iou": 0.0
+  }
+]

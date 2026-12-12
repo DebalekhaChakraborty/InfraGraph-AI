@@ -1,13 +1,14 @@
 {
   "absorbed_diagram_id": "app_db_topology",
   "run_id": "ONB-012",
-  "nodes_absorbed": 9,
-  "edges_absorbed": 11,
-  "shared_entities_matched": 9,
+  "nodes_absorbed": 10,
+  "edges_absorbed": 15,
+  "shared_entities_matched": 10,
   "cross_diagram_links_created": 3,
   "matched_entities": [
     "APP-01",
     "APP-02",
+    "APP-03",
     "APP-LB-01",
     "DB-CACHE-01",
     "DB-MASTER",

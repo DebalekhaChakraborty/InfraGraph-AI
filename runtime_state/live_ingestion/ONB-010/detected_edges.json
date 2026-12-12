@@ -1,10 +1,64 @@
 [
   {
+    "source": "RFDET-004",
+    "target": "RFDET-007",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.46,
+    "connector_id": "SEG-249",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-006",
+    "target": "RFDET-007",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.458,
+    "connector_id": "SEG-029",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-003",
+    "target": "RFDET-002",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.413,
+    "connector_id": "SEG-159",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-007",
+    "target": "RFDET-003",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.4,
+    "connector_id": "SEG-062",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-001",
+    "target": "RFDET-007",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.392,
+    "connector_id": "SEG-073",
+    "source_type": "vision_connector_extraction"
+  },
+  {
+    "source": "RFDET-002",
+    "target": "RFDET-005",
+    "relationship": "connected_to",
+    "label": "",
+    "confidence": 0.38,
+    "connector_id": "SEG-097",
+    "source_type": "vision_connector_extraction"
+  },
+  {
     "source": "WAN-ISP-01",
     "target": "WAN-MPLS-CORE",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
+    "confidence": 0.91,
     "connector_id": "edge_000",
     "source_type": "annotation_connector"
   },
@@ -13,7 +67,7 @@
     "target": "WAN-MPLS-CORE",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
+    "confidence": 0.91,
     "connector_id": "edge_001",
     "source_type": "annotation_connector"
   },
@@ -22,7 +76,7 @@
     "target": "WAN-PE-01",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
+    "confidence": 0.91,
     "connector_id": "edge_002",
     "source_type": "annotation_connector"
   },
@@ -31,7 +85,7 @@
     "target": "WAN-PE-02",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
+    "confidence": 0.91,
     "connector_id": "edge_003",
     "source_type": "annotation_connector"
   },
@@ -40,7 +94,7 @@
     "target": "DC-RTR-01",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
+    "confidence": 0.91,
     "connector_id": "edge_004",
     "source_type": "annotation_connector"
   },
@@ -49,7 +103,7 @@
     "target": "DC-FW-01",
     "relationship": "connected_to",
     "label": "",
-    "confidence": 0.78,
+    "confidence": 0.91,
     "connector_id": "edge_005",
     "source_type": "annotation_connector"
   }
